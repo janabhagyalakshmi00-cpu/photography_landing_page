@@ -162,3 +162,29 @@ form textarea{
 form button{
     width: 100%;
 }
+@media(max-width: 768px){
+
+    nav{
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    nav ul{
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li{
+        margin: 10px;
+    }
+
+    .hero-text h1{
+        font-size: 40px;
+    }
+
+    .hero-text p{
+        font-size: 18px;
+    }
+
+}
